@@ -1,0 +1,2422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediTrak</title>
+    <!-- Logo in Tab -->
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+    
+    <div class="body-wrapper">
+
+        <div class="nav-bar">
+
+            <div class="logo-button">
+                <a class="home" href="./index.html">
+                    <div class="logo">
+                        <img src="images/Logo.svg" alt="Bloomify Logo">
+                    </div>
+                </a>
+
+                <div class="expbtn">
+                    <img src="./images/Icon Frame.svg" alt="Expand Btn">
+                </div>
+            </div>
+
+            <div class="navlinks">
+                
+                <div class="nav-tab">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    <p>Overview</p>
+                </div>
+
+                <div class="nav-tab">
+                    <span class="material-symbols-outlined">chart_data</span>
+                    <p>Records</p>
+                </div>
+
+                <a class="page-anchor" href="#">
+                    <div class="nav-tab nav-tab-active">
+                        <span class="material-symbols-outlined">docs</span>
+                        <p>Appointments</p>
+                    </div>
+                </a>
+
+                <a class="page-anchor" href="#">
+                    <div class="nav-tab">
+                        <span class="material-symbols-outlined">receipt_long</span>
+                        <p>Payments</p>
+                    </div>
+                </a>
+
+                <a class="page-anchor" href="#">
+                    <div class="nav-tab">
+                        <span class="material-symbols-outlined">mail</span>
+                        <p>Messages</p>
+                    </div>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="content-wrapper">
+
+            <div class="title-bar">
+                <div class="title-container">
+                    <p class="page-heading">Appointment Management</p>
+                    <p class="page-sum">Seamlessly manage your medical appointments in one place.</p>
+                </div>
+
+                <form class="search-container">
+                    <span class="material-symbols-outlined search-icon">search</span>
+                    <input type="search" name="search" id="search" class="search" placeholder="Search for Doctor, Prescription...">
+                </form>
+
+                <div class="profile-container">
+                    <a class="not-link" href="#">
+                        <div class="notification">
+                            <img src="./images/notification.svg" alt="notification">
+                        </div>
+                    </a>
+
+                    <div class="profile-pic">
+                        <img src="images/animoji.svg" alt="Profile Picture">
+                    </div>
+                </div>
+
+                <div class="menu-button">
+                    <span class="material-symbols-outlined">menu</span>
+                </div>
+            </div>
+
+            <div class="mobile-nav">
+                
+                <div class="nav-tab">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    <p>Overview</p>
+                </div>
+
+                <div class="nav-tab">
+                    <span class="material-symbols-outlined">chart_data</span>
+                    <p>Medical Records</p>
+                </div>
+
+                <a class="page-anchor" href="./order.html">
+                    <div class="nav-tab nav-tab-active">
+                        <span class="material-symbols-outlined">docs</span>
+                        <p>Appointments</p>
+                    </div>
+                </a>
+
+                <a class="page-anchor" href="./cart.html">
+                    <div class="nav-tab">
+                        <span class="material-symbols-outlined">receipt_long</span>
+                        <p>Payments</p>
+                    </div>
+                </a>
+
+                <a class="page-anchor" href="./invoice.html">
+                    <div class="nav-tab">
+                        <span class="material-symbols-outlined">mail</span>
+                        <p>Messages</p>
+                    </div>
+                </a>
+
+            </div>
+
+            <div class="card-wrapper">
+                <div class="card">
+                    <div class="card-title">
+                        <p class="card-name">Upcoming Appointments</p>
+
+                        <span class="material-symbols-outlined desc-icon">calendar_month</span>
+                    </div>
+
+                    <div class="card-details">
+                        <div class="card-fig">
+                            <p>8</p>
+                        </div>
+
+                        <div class="card-chip">
+                            <p>+ 2 this week</p>
+
+                            <span class="material-symbols-outlined">trending_up</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">
+                        <p class="card-name">Active Prescription</p>
+
+                        <span class="material-symbols-outlined desc-icon-1">prescriptions</span>
+                    </div>
+
+                    <div class="card-details">
+                        <div class="card-fig">
+                            <p>3</p>
+                        </div>
+
+                        <!-- <div class="card-chip">
+                            <p>+15</p>
+
+                            <span class="material-symbols-outlined">trending_up</span>
+                        </div> -->
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">
+                        <p class="card-name">Medical Records</p>
+
+                        <span class="material-symbols-outlined desc-icon-2">article</span>
+                    </div>
+
+                    <div class="card-details">
+                        <div class="card-fig">
+                            <p>84</p>
+                        </div>
+
+                        <!-- <div class="card-chip">
+                            <p>-54%</p>
+
+                            <span class="material-symbols-outlined">trending_up</span>
+                        </div> -->
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">
+                        <p class="card-name">Health Score</p>
+
+                        <span class="material-symbols-outlined desc-icon-3">chart_data</span>
+                    </div>
+
+                    <div class="card-details">
+                        <div class="card-fig">
+                            <p>92%</p>
+                        </div>
+
+                        <div class="card-chip">
+                            <p>+ 10%</p>
+
+                            <span class="material-symbols-outlined">trending_up</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-wrapper">
+                <div class="tab-container">
+                    <div class="tab active-tab" data-target="appointment-table">
+                        <p class="tab-text">Appointments</p>
+                    </div>
+
+                    <div class="tab" data-target="prescriptions-table">
+                        <p class="tab-text">Prescription</p>
+                    </div>
+
+                    <div class="tab" data-target="med-records-table">
+                        <p class="tab-text">Medical History</p>
+                    </div>
+                </div>
+
+                <div class="filter-btn-container">
+                    <!-- <div class="filter-btn">
+                        <span class="material-symbols-outlined">filter_list</span>
+                        <p>All Filter</p>
+                        <span class="material-symbols-outlined">stat_minus_1</span>
+                    </div>
+
+                    <div class="filter-btn">
+                        <span class="material-symbols-outlined">publish</span>
+                        <p>Export CSV</p>
+                    </div>
+
+                    <div class="filter-btn">
+                        <span class="material-symbols-outlined">download</span>
+                        <p>Download Report</p>
+                    </div> -->
+
+                    <div class="filter-btn filter-main">
+                        <span class="material-symbols-outlined">add_2</span>
+                        <p>New Schedule</p>
+                    </div>
+                </div>
+            </div>
+
+           
+
+                <div class="tab-content appointment-table active-table">
+
+                    <div class="appointments-table">
+
+                        <div class="appointment-card">
+                            <div class="card-header">
+                                <div class="doctor-role">
+                                    <p class="doctor-name">Dr. Sarah Johnson</p>
+                                    <p class="doctor-specialty">Cardiologist</p>
+                                </div>
+
+                                <div class="appointmnet-completed">
+                                    <p>completed</p> 
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">calendar_month</span>
+                                    <p class="info-label">October 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">Schedule</span>
+                                    <p class="info-label">12:00 PM</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">location_on</span>
+                                    <p class="info-label">Main Clinic, Room 300</p>
+                                </div>
+
+                            </div>
+
+                            <div class="button-wrapper">
+                                <div class="action-button reschedule-btn">
+                                    <p>Reschedule</p>
+                                </div>
+
+                                <div class="action-button cancel-btn">
+                                    <p>Cancel</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="appointment-card">
+                            <div class="card-header">
+                                <div class="doctor-role">
+                                    <p class="doctor-name">Dr. Sarah Johnson</p>
+                                    <p class="doctor-specialty">Cardiologist</p>
+                                </div>
+
+                                <div class="appointmnet-completed">
+                                    <p>Completed</p> 
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">calendar_month</span>
+                                    <p class="info-label">October 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">Schedule</span>
+                                    <p class="info-label">12:00 PM</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">location_on</span>
+                                    <p class="info-label">Main Clinic, Room 300</p>
+                                </div>
+
+                            </div>
+
+                            <div class="button-wrapper">
+                                <div class="action-button reschedule-btn">
+                                    <p>Reschedule</p>
+                                </div>
+
+                                <div class="action-button cancel-btn">
+                                    <p>Cancel</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="appointment-card">
+                            <div class="card-header">
+                                <div class="doctor-role">
+                                    <p class="doctor-name">Dr. Sarah Johnson</p>
+                                    <p class="doctor-specialty">Cardiologist</p>
+                                </div>
+
+                                <div class="appointment-card-chip">
+                                    <p>Upcoming</p> 
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">calendar_month</span>
+                                    <p class="info-label">October 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">Schedule</span>
+                                    <p class="info-label">12:00 PM</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">location_on</span>
+                                    <p class="info-label">Main Clinic, Room 300</p>
+                                </div>
+
+                            </div>
+
+                            <div class="button-wrapper">
+                                <div class="action-button reschedule-btn">
+                                    <p>Reschedule</p>
+                                </div>
+
+                                <div class="action-button cancel-btn">
+                                    <p>Cancel</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="appointment-card">
+                            <div class="card-header">
+                                <div class="doctor-role">
+                                    <p class="doctor-name">Dr. Sarah Johnson</p>
+                                    <p class="doctor-specialty">Cardiologist</p>
+                                </div>
+
+                                <div class="appointment-card-chip">
+                                    <p>Upcoming</p> 
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">calendar_month</span>
+                                    <p class="info-label">October 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">Schedule</span>
+                                    <p class="info-label">12:00 PM</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">location_on</span>
+                                    <p class="info-label">Main Clinic, Room 300</p>
+                                </div>
+
+                            </div>
+
+                            <div class="button-wrapper">
+                                <div class="action-button reschedule-btn">
+                                    <p>Reschedule</p>
+                                </div>
+
+                                <div class="action-button cancel-btn">
+                                    <p>Cancel</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="appointment-card">
+                            <div class="card-header">
+                                <div class="doctor-role">
+                                    <p class="doctor-name">Dr. Sarah Johnson</p>
+                                    <p class="doctor-specialty">Cardiologist</p>
+                                </div>
+
+                                <div class="appointment-card-chip">
+                                    <p>Upcoming</p> 
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">calendar_month</span>
+                                    <p class="info-label">October 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">Schedule</span>
+                                    <p class="info-label">12:00 PM</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">location_on</span>
+                                    <p class="info-label">Main Clinic, Room 300</p>
+                                </div>
+
+                            </div>
+
+                            <div class="button-wrapper">
+                                <div class="action-button reschedule-btn">
+                                    <p>Reschedule</p>
+                                </div>
+
+                                <div class="action-button cancel-btn">
+                                    <p>Cancel</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="appointment-card">
+                            <div class="card-header">
+                                <div class="doctor-role">
+                                    <p class="doctor-name">Dr. Sarah Johnson</p>
+                                    <p class="doctor-specialty">Cardiologist</p>
+                                </div>
+
+                                <div class="appointment-card-chip">
+                                    <p>Upcoming</p> 
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">calendar_month</span>
+                                    <p class="info-label">October 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">Schedule</span>
+                                    <p class="info-label">12:00 PM</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">location_on</span>
+                                    <p class="info-label">Main Clinic, Room 300</p>
+                                </div>
+
+                            </div>
+
+                            <div class="button-wrapper">
+                                <div class="action-button reschedule-btn">
+                                    <p>Reschedule</p>
+                                </div>
+
+                                <div class="action-button cancel-btn">
+                                    <p>Cancel</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="appointment-card">
+                            <div class="card-header">
+                                <div class="doctor-role">
+                                    <p class="doctor-name">Dr. Sarah Johnson</p>
+                                    <p class="doctor-specialty">Cardiologist</p>
+                                </div>
+
+                                <div class="appointment-card-chip">
+                                    <p>Upcoming</p> 
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">calendar_month</span>
+                                    <p class="info-label">October 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">Schedule</span>
+                                    <p class="info-label">12:00 PM</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">location_on</span>
+                                    <p class="info-label">Main Clinic, Room 300</p>
+                                </div>
+
+                            </div>
+
+                            <div class="button-wrapper">
+                                <div class="action-button reschedule-btn">
+                                    <p>Reschedule</p>
+                                </div>
+
+                                <div class="action-button cancel-btn">
+                                    <p>Cancel</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="appointment-card">
+                            <div class="card-header">
+                                <div class="doctor-role">
+                                    <p class="doctor-name">Dr. Sarah Johnson</p>
+                                    <p class="doctor-specialty">Cardiologist</p>
+                                </div>
+
+                                <div class="appointment-card-chip">
+                                    <p>Upcoming</p> 
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">calendar_month</span>
+                                    <p class="info-label">October 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">Schedule</span>
+                                    <p class="info-label">12:00 PM</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">location_on</span>
+                                    <p class="info-label">Main Clinic, Room 300</p>
+                                </div>
+
+                            </div>
+
+                            <div class="button-wrapper">
+                                <div class="action-button reschedule-btn">
+                                    <p>Reschedule</p>
+                                </div>
+
+                                <div class="action-button cancel-btn">
+                                    <p>Cancel</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="appointment-card">
+                            <div class="card-header">
+                                <div class="doctor-role">
+                                    <p class="doctor-name">Dr. Sarah Johnson</p>
+                                    <p class="doctor-specialty">Cardiologist</p>
+                                </div>
+
+                                <div class="appointment-canceled">
+                                    <p>Canceled</p> 
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">calendar_month</span>
+                                    <p class="info-label">October 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">Schedule</span>
+                                    <p class="info-label">12:00 PM</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined info-icon">location_on</span>
+                                    <p class="info-label">Main Clinic, Room 300</p>
+                                </div>
+
+                            </div>
+
+                            <div class="button-wrapper">
+                                <div class="action-button reschedule-btn">
+                                    <p>Reschedule</p>
+                                </div>
+
+                                <div class="action-button cancel-btn">
+                                    <p>Cancel</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- <div class="table-title">
+                            <div class="cell">
+                                <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                <p>Order ID</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Customer Name</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Product Name</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Order Date</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Delivery Status</p>
+                            </div>
+
+                            <div class="cell menu-cell">
+                                <p>Payment</p>
+                            </div>
+
+                            <div class="cell menu-cell">
+                                <p>Action</p>
+                            </div>
+
+                        </div>
+
+                        <div class="table-wrapper">
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip pending">
+                                        <p>Pending</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip shipped">
+                                        <p>Shipped</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip pending">
+                                        <p>Pending</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip canceled">
+                                        <p>Canceled</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip processing">
+                                        <p>Processing</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        </div> -->
+
+                        <!-- <div class="pagination-wrapper">
+
+                            <div class="direction">
+                                <div class="previous">
+                                    <span class="material-symbols-outlined">arrow_back</span>
+                                    <p>Previous</p>
+                                </div>
+
+                                <div class="next">
+                                    <p>Next</p>
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+                                </div>
+                            </div>
+
+                            <div class="pages">
+                                <div class="num act-num">
+                                    <p>1</p>
+                                </div>
+
+                                <div class="num">
+                                    <p>2</p>
+                                </div>
+
+                                <div class="num">
+                                    <p>3</p>
+                                </div>
+
+                                <div class="num">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+
+                                <div class="num">
+                                    <p>9</p>
+                                </div>
+
+                                <div class="num">
+                                    <p>10</p>
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+                
+                </div>
+
+                <div class="tab-content prescriptions-table">
+
+                    <div class="prescriptions-table">
+
+                        <div class="prescriptions-card">
+                            <div class="prescriptions-card-header">
+                                <div class="med-detail">
+                                    <div class="med-avatar">
+                                        <span class="material-symbols-outlined pill-color">pill</span>
+                                    </div>
+
+                                    <div class="medcine">
+                                        <p class="med-name">Lisinopril</p>
+                                        <p class="med-quantity">10mg</p>
+                                    </div>
+                                </div>
+
+                                <span class="material-symbols-outlined">more_horiz</span>
+                            </div>
+
+                            <div class="freq-refills">
+                                <div class="freq">
+                                    <p class="freq-title">Frequency</p>
+                                    <p class="freq-time">Once Daily</p>
+                                </div>
+
+                                <div class="refills">
+                                    <p class="refills-title">Refills Left</p>
+                                    <p class="refills-num">3 left</p>   
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">account_circle</span>
+                                    <p class="info-label">Dr. Sarah Johnson</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    <p class="info-label">Prescribed: Jan 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    <p class="info-label">Expires: Jul 15, 2025</p>
+                                </div>
+
+                            </div>
+
+                            <div class="info-wrapper">
+                                <span class="material-symbols-outlined info-alert-icon">info</span>
+
+                                <p>Take with food in the morning. Avoid grapefruit juice.</p>
+                            </div>
+                        </div>
+
+                        <div class="prescriptions-card">
+                            <div class="prescriptions-card-header">
+                                <div class="med-detail">
+                                    <div class="med-avatar">
+                                        <span class="material-symbols-outlined pill-color">pill</span>
+                                    </div>
+
+                                    <div class="medcine">
+                                        <p class="med-name">Lisinopril</p>
+                                        <p class="med-quantity">10mg</p>
+                                    </div>
+                                </div>
+
+                                <span class="material-symbols-outlined">more_horiz</span>
+                            </div>
+
+                            <div class="freq-refills">
+                                <div class="freq">
+                                    <p class="freq-title">Frequency</p>
+                                    <p class="freq-time">Once Daily</p>
+                                </div>
+
+                                <div class="refills">
+                                    <p class="refills-title">Refills Left</p>
+                                    <p class="refills-num">3 left</p>   
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">account_circle</span>
+                                    <p class="info-label">Dr. Sarah Johnson</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    <p class="info-label">Prescribed: Jan 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    <p class="info-label">Expires: Jul 15, 2025</p>
+                                </div>
+
+                            </div>
+
+                            <div class="info-wrapper">
+                                <span class="material-symbols-outlined info-alert-icon">info</span>
+
+                                <p>Take with food in the morning. Avoid grapefruit juice.</p>
+                            </div>
+                        </div>
+
+                        <div class="prescriptions-card">
+                            <div class="prescriptions-card-header">
+                                <div class="med-detail">
+                                    <div class="med-avatar">
+                                        <span class="material-symbols-outlined pill-color">pill</span>
+                                    </div>
+
+                                    <div class="medcine">
+                                        <p class="med-name">Lisinopril</p>
+                                        <p class="med-quantity">10mg</p>
+                                    </div>
+                                </div>
+
+                                <span class="material-symbols-outlined">more_horiz</span>
+                            </div>
+
+                            <div class="freq-refills">
+                                <div class="freq">
+                                    <p class="freq-title">Frequency</p>
+                                    <p class="freq-time">Once Daily</p>
+                                </div>
+
+                                <div class="refills">
+                                    <p class="refills-title">Refills Left</p>
+                                    <p class="refills-num">3 left</p>   
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">account_circle</span>
+                                    <p class="info-label">Dr. Sarah Johnson</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    <p class="info-label">Prescribed: Jan 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    <p class="info-label">Expires: Jul 15, 2025</p>
+                                </div>
+
+                            </div>
+
+                            <div class="info-wrapper">
+                                <span class="material-symbols-outlined info-alert-icon">info</span>
+
+                                <p>Take with food in the morning. Avoid grapefruit juice.</p>
+                            </div>
+                        </div>
+
+                        <div class="prescriptions-card">
+                            <div class="prescriptions-card-header">
+                                <div class="med-detail">
+                                    <div class="med-avatar">
+                                        <span class="material-symbols-outlined pill-color">pill</span>
+                                    </div>
+
+                                    <div class="medcine">
+                                        <p class="med-name">Lisinopril</p>
+                                        <p class="med-quantity">10mg</p>
+                                    </div>
+                                </div>
+
+                                <span class="material-symbols-outlined">more_horiz</span>
+                            </div>
+
+                            <div class="freq-refills">
+                                <div class="freq">
+                                    <p class="freq-title">Frequency</p>
+                                    <p class="freq-time">Once Daily</p>
+                                </div>
+
+                                <div class="refills">
+                                    <p class="refills-title">Refills Left</p>
+                                    <p class="refills-num">3 left</p>   
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">account_circle</span>
+                                    <p class="info-label">Dr. Sarah Johnson</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    <p class="info-label">Prescribed: Jan 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    <p class="info-label">Expires: Jul 15, 2025</p>
+                                </div>
+
+                            </div>
+
+                            <div class="info-wrapper">
+                                <span class="material-symbols-outlined info-alert-icon">info</span>
+
+                                <p>Take with food in the morning. Avoid grapefruit juice.</p>
+                            </div>
+                        </div>
+
+                        <div class="prescriptions-card">
+                            <div class="prescriptions-card-header">
+                                <div class="med-detail">
+                                    <div class="med-avatar">
+                                        <span class="material-symbols-outlined pill-color">pill</span>
+                                    </div>
+
+                                    <div class="medcine">
+                                        <p class="med-name">Lisinopril</p>
+                                        <p class="med-quantity">10mg</p>
+                                    </div>
+                                </div>
+
+                                <span class="material-symbols-outlined">more_horiz</span>
+                            </div>
+
+                            <div class="freq-refills">
+                                <div class="freq">
+                                    <p class="freq-title">Frequency</p>
+                                    <p class="freq-time">Once Daily</p>
+                                </div>
+
+                                <div class="refills">
+                                    <p class="refills-title">Refills Left</p>
+                                    <p class="refills-num">3 left</p>   
+                                </div>
+                            </div>
+
+                            <div class="card-content">
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">account_circle</span>
+                                    <p class="info-label">Dr. Sarah Johnson</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    <p class="info-label">Prescribed: Jan 15, 2025</p>
+                                </div>
+
+                                <div class="info-item">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    <p class="info-label">Expires: Jul 15, 2025</p>
+                                </div>
+
+                            </div>
+
+                            <div class="info-wrapper">
+                                <span class="material-symbols-outlined info-alert-icon">info</span>
+
+                                <p>Take with food in the morning. Avoid grapefruit juice.</p>
+                            </div>
+                        </div>
+
+                    
+
+                        <!-- <div class="table-title">
+                            <div class="cell">
+                                <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                <p>Order ID</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Customer Name</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Product Name</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Order Date</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Delivery Status</p>
+                            </div>
+
+                            <div class="cell menu-cell">
+                                <p>Payment</p>
+                            </div>
+
+                            <div class="cell menu-cell">
+                                <p>Action</p>
+                            </div>
+
+                        </div>
+
+                        <div class="table-wrapper">
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip pending">
+                                        <p>Pending</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip shipped">
+                                        <p>Shipped</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip pending">
+                                        <p>Pending</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip canceled">
+                                        <p>Canceled</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip processing">
+                                        <p>Processing</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>#302025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Victor Williamson</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Wall Clock Special Edition</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>22 Jan 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-icon">
+                                        <img src="./images/Visa icon.svg" alt="Payment Method">
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        </div> -->
+
+                        <!-- <div class="pagination-wrapper">
+
+                            <div class="direction">
+                                <div class="previous">
+                                    <span class="material-symbols-outlined">arrow_back</span>
+                                    <p>Previous</p>
+                                </div>
+
+                                <div class="next">
+                                    <p>Next</p>
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+                                </div>
+                            </div>
+
+                            <div class="pages">
+                                <div class="num act-num">
+                                    <p>1</p>
+                                </div>
+
+                                <div class="num">
+                                    <p>2</p>
+                                </div>
+
+                                <div class="num">
+                                    <p>3</p>
+                                </div>
+
+                                <div class="num">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+
+                                <div class="num">
+                                    <p>9</p>
+                                </div>
+
+                                <div class="num">
+                                    <p>10</p>
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+
+                </div>
+
+                <div class="tab-content med-records-table">
+
+                    <div class="med-records-table">
+
+                        <div class="table-title">
+                            <div class="cell">
+                                <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                <p>S/No.</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Title</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Doctor</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Date</p>
+                            </div>
+
+                            <div class="cell">
+                                <p>Note</p>
+                            </div>
+
+                            <div class="cell menu-cell">
+                                <p>Status</p>
+                            </div>
+
+                            <div class="cell menu-cell">
+                                <p>Action</p>
+                            </div>
+
+                        </div>
+
+                        <div class="table-wrapper">
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+
+                        </div>
+
+                        <div class="row grey-row">
+
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                            <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        <div class="row grey-row">
+                                <div class="table-cell">
+                                    <span class="material-symbols-outlined title-check">check_box_outline_blank</span>
+                                    <p>REC-001</p>
+                                </div>
+
+                                <div class="column-cell">
+                                    <p class="test-title">Cardiac Stress Test</p>
+                                    <p class="test-title-p">Cardiology</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>Dr Joseph Daniel</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>October 20, 2025</p>
+                                </div>
+
+                                <div class="table-cell">
+                                    <p>No abnormalities detected. Heart function normal under stress conditions</p>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <div class="table-chip completed">
+                                        <p>completed</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-cell menu-cell">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+                        </div>
+
+                        </div>
+
+                        <div class="pagination-wrapper">
+
+                            <div class="direction">
+                                <div class="previous">
+                                    <span class="material-symbols-outlined">arrow_back</span>
+                                    <p>Previous</p>
+                                </div>
+
+                                <div class="next">
+                                    <p>Next</p>
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+                                </div>
+                            </div>
+
+                            <div class="pages">
+                                <div class="num act-num">
+                                    <p>1</p>
+                                </div>
+
+                                <div class="num">
+                                    <p>2</p>
+                                </div>
+
+                                <div class="num">
+                                    <p>3</p>
+                                </div>
+
+                                <div class="num">
+                                    <span class="material-symbols-outlined">more_horiz</span>
+                                </div>
+
+                                <div class="num">
+                                    <p>9</p>
+                                </div>
+
+                                <div class="num">
+                                    <p>10</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            
+           
+
+        </div>
+
+    </div>
+
+
+<!-- External Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
